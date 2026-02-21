@@ -3,7 +3,7 @@
 //! Fournit des structures pour définir et vérifier les seuils
 //! de différentes métriques système.
 
-use crate::utils::errors::Result;
+use colored::Colorize;
 
 /// Seuils configurables pour les alertes
 #[derive(Debug, Clone)]
@@ -361,5 +361,3 @@ impl Trend {
         }
     }
 }
-
-use colored::Colorize;

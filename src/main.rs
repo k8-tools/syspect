@@ -14,7 +14,7 @@ mod watchers;
 mod utils;
 
 use app::App;
-use display::{print_banner, print_quick_help};
+use display::print_banner;
 
 /// syspect - Outil de surveillance système
 #[derive(Parser)]
@@ -70,7 +70,7 @@ enum Commands {
         mount: Option<String>,
         
         /// Affiche les tailles en format lisible
-        #[arg(short, long)]
+        #[arg(short = 'H', long)]
         human: bool,
         
         /// Seuil d'alerte en pourcentage
@@ -160,7 +160,7 @@ fn main() {
     }
     
     // Crée l'application
-    let mut app = match App::new() {
+    let app = match App::new() {
         Ok(app) => app,
         Err(e) => {
             eprintln!("{} Erreur d'initialisation: {}", "❌".red(), e);

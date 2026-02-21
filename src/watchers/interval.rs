@@ -3,14 +3,11 @@
 //! Fournit des fonctionnalités pour collecter des métriques
 //! à des intervalles spécifiques et les stocker.
 
-use super::{WatchConfig, WatchState};
+use super::WatchConfig;
 use crate::collectors::{
     SystemCollector,
     cpu::CpuCollector,
     memory::MemoryCollector,
-    disk::DiskCollector,
-    network::NetworkCollector,
-    process::ProcessCollector,
 };
 use crate::exporters::{SystemSnapshot, ExportFormat};
 use colored::Colorize;

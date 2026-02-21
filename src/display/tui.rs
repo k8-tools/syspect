@@ -7,7 +7,6 @@ use crate::collectors::{
     process::{ProcessCollector, ProcessMetrics, ProcessSortBy, ProcessFilter},
     SystemCollector,
 };
-use crate::display::colors;
 
 use crossterm::{
     event::{self, DisableMouseCapture, EnableMouseCapture, Event, KeyCode, KeyEventKind},
@@ -178,7 +177,7 @@ impl App {
                 self.filter = Some("firefox".to_string()); // Exemple
                 self.refresh();
             }
-            KeyCode::Char('k') => {
+            KeyCode::Char('K') => {
                 // Demande confirmation pour tuer le processus
                 if let Some(proc) = self.processes.get(self.selected_index) {
                     self.confirm_message = Some(format!(

@@ -8,7 +8,6 @@ use crate::utils::errors::{Result, SyspectError};
 use crate::display::table::{Table, Cell, BorderStyle};
 use colored::Colorize;
 use std::fs;
-use std::io::Write;
 use std::path::Path;
 
 /// Générateur de rapports textuels
@@ -151,7 +150,7 @@ Uptime: {}
         ]).with_border_style(BorderStyle::Simple);
         
         for d in &disk.disks {
-            let usage_color = if d.usage_percent > 90.0 {
+            let _usage_color = if d.usage_percent > 90.0 {
                 "red"
             } else if d.usage_percent > 70.0 {
                 "yellow"

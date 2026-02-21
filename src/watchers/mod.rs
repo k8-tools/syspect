@@ -224,7 +224,7 @@ pub trait WatchCallback {
 pub struct ConsoleCallback;
 
 impl WatchCallback for ConsoleCallback {
-    fn on_tick(&mut self, state: &WatchState) {
+    fn on_tick(&mut self, _state: &WatchState) {
         // Affichage géré par le watcher spécifique
     }
     

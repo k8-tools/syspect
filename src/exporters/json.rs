@@ -6,7 +6,7 @@ use super::{Exporter, SystemSnapshot};
 use crate::utils::errors::{Result, SyspectError};
 use serde_json;
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 /// Exporteur JSON
 pub struct JsonExporter;
@@ -73,7 +73,7 @@ pub fn export_processes_only(processes: &crate::collectors::process::ProcessesMe
 
 /// Crée un fichier JSON avec timestamp
 pub fn export_with_timestamp(snapshot: &SystemSnapshot, base_path: &Path) -> Result<PathBuf> {
-    use std::path::PathBuf;
+    
     
     let timestamp = chrono::Local::now().format("%Y%m%d_%H%M%S");
     let filename = format!("syspect_{}.json", timestamp);
@@ -84,5 +84,3 @@ pub fn export_with_timestamp(snapshot: &SystemSnapshot, base_path: &Path) -> Res
     
     Ok(path)
 }
-
-use std::path::PathBuf;

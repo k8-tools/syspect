@@ -191,7 +191,7 @@ impl Table {
         line
     }
     
-    fn render_row(&self, cells: &[Cell], is_header: bool) -> String {
+    fn render_row(&self, cells: &[Cell], _is_header: bool) -> String {
         let chars = self.get_border_chars();
         let mut line = String::new();
         

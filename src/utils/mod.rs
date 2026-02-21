@@ -7,7 +7,6 @@ pub mod config;
 pub mod helpers;
 
 pub use helpers::format_uptime;
-pub use helpers::format_process_state;
 
 use std::time::{Duration, Instant};
 

@@ -19,7 +19,6 @@ use crossterm::{
     ExecutableCommand,
 };
 use std::io::{self, Write};
-use std::time::Duration;
 
 /// Surveille les processus en temps réel avec affichage console
 pub fn watch_processes(

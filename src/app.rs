@@ -4,8 +4,6 @@
 
 use crate::collectors::{
     SystemCollector,
-    cpu::CpuCollector,
-    memory::MemoryCollector,
     disk::DiskCollector,
     network::NetworkCollector,
     process::{ProcessCollector, ProcessSortBy, ProcessFilter},
@@ -73,7 +71,7 @@ impl App {
     }
     
     /// Exécute la commande top
-    pub fn run_top(&self, interval: Option<u64>, count: Option<usize>) -> Result<()> {
+    pub fn run_top(&self, _interval: Option<u64>, _count: Option<usize>) -> Result<()> {
         use crate::display::tui::run_tui;
         
         // Pour l'instant, utilise l'interface TUI complète

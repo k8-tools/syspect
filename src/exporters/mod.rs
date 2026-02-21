@@ -85,7 +85,7 @@ impl SystemSnapshot {
                                disk::DiskCollector, network::NetworkCollector, process::ProcessCollector};
         
         let system_collector = SystemCollector::new();
-        let sysinfo_system = sysinfo::System::new_all();
+        let _sysinfo_system = sysinfo::System::new_all();
         
         let cpu_collector = CpuCollector::new(system_collector.clone());
         let memory_collector = MemoryCollector::new(system_collector.clone());
