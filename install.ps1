@@ -21,7 +21,7 @@ if (-not (Test-Path "Cargo.toml")) {
     if (Test-Path $tempDir) {
         Remove-Item -Recurse -Force $tempDir
     }
-    git clone https://github.com/syspect/syspect.git $tempDir
+    git clone https://github.com/k8-sn/syspect.git $tempDir
     Set-Location $tempDir
 }
 

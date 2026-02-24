@@ -28,7 +28,7 @@
 
 ```bash
 # Cloner le repository
-git clone https://github.com/syspect/syspect.git
+git clone https://github.com/k8-sn/syspect.git
 cd syspect
 
 # Compiler en mode release

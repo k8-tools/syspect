@@ -26,7 +26,7 @@ echo -e "${GREEN}✓ Rust version: $RUST_VERSION${NC}"
 # Cloner le repository si nécessaire
 if [ ! -f "Cargo.toml" ]; then
     echo -e "${YELLOW}📦 Clonage du repository...${NC}"
-    git clone https://github.com/syspect/syspect.git /tmp/syspect
+    git clone https://github.com/k8-sn/syspect.git /tmp/syspect
     cd /tmp/syspect
 fi
 
